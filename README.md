@@ -34,4 +34,10 @@ Open the notebooks from the Jupyter interface. Dataset locations and available c
 
 ## Data and generated files
 
-Datasets, benchmark videos, model weights, outputs, and reports are local assets and are excluded from Git. Provide the required data and benchmark inputs locally before running the relevant notebooks.
+Datasets, benchmark videos, model weights, outputs, and reports are excluded from Git. Download the dataset and benchmark inputs from the [data-v1 GitHub Release](https://github.com/MiraCommits/yolo26-fire-smoke-benchmark/releases/tag/data-v1).
+
+Download all eight `dataset-part-*.zip` assets and extract each into the project root. The large source archive `data/raw/dfire_04/archive.zip` is split into two `.part` files; download both and reassemble it on Windows with:
+
+```cmd
+copy /b dfire-archive.zip.part01+dfire-archive.zip.part02 data\raw\dfire_04\archive.zip
+```
